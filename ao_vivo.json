@@ -1,5 +1,5 @@
 {
-  "series24h": {
+  "SERIES 24H": {
     "pagina_1": [
       {
         "titulo": "Aeroporto Area Restrita",
@@ -638,7 +638,7 @@
       }
     ]
   },
-  "band": {
+  "BAND": {
     "pagina_1": [
       {
         "titulo": "BD RECIFE TV TRIBUNA",
@@ -717,7 +717,7 @@
       }
     ]
   },
-  "novelas24h": {
+  "NOVELAS 24H": {
     "pagina_1": [
       {
         "titulo": "Cabocla 2004",
@@ -876,7 +876,7 @@
       }
     ]
   },
-  "infantil24h": {
+  "INFANTIL 24H": {
     "pagina_1": [
       {
         "titulo": "OS PINGUINS DE MADAGASCAR",
@@ -2780,7 +2780,7 @@
       }
     ]
   },
-  "comedia24h": {
+  "COMEDIA 24H": {
     "pagina_1": [
       {
         "titulo": "Ta no Ar: A TV na TV",
@@ -3034,7 +3034,7 @@
       }
     ]
   },
-  "filmes24h": {
+  "FILMES 24H": {
     "pagina_1": [
       {
         "titulo": "007",
@@ -3448,7 +3448,7 @@
       }
     ]
   },
-  "filmeseseries": {
+  "FILMES E SERIES": {
     "pagina_1": [
       {
         "titulo": "A&E FHD",
@@ -3782,7 +3782,7 @@
       }
     ]
   },
-  "radiosaovivo": {
+  "RADIOS AO VIVO": {
     "pagina_1": [
       {
         "titulo": "Adoro Flashback",
@@ -4431,7 +4431,7 @@
       }
     ]
   },
-  "abertos": {
+  "ABERTOS": {
     "pagina_1": [
       {
         "titulo": "AGRO CANAL HD",
@@ -4760,7 +4760,7 @@
       }
     ]
   },
-  "copacampeonato": {
+  "COPA/CAMPEONATO": {
     "pagina_1": [
       {
         "titulo": "ALAGOANO 01",
@@ -4889,7 +4889,7 @@
       }
     ]
   },
-  "globo": {
+  "GLOBO": {
     "pagina_1": [
       {
         "titulo": "AMAZONICA RIO BRANCO FHD",
@@ -6083,7 +6083,7 @@
       }
     ]
   },
-  "documentarios": {
+  "DOCUMENTARIOS": {
     "pagina_1": [
       {
         "titulo": "ANIMAL PLANET 4K",
@@ -6367,7 +6367,7 @@
       }
     ]
   },
-  "payperview": {
+  "PAY-PER-VIEW": {
     "pagina_1": [
       {
         "titulo": "APPLETV+ 01",
@@ -6741,7 +6741,7 @@
       }
     ]
   },
-  "cmerasaovivo": {
+  "Câmeras Ao Vivo": {
     "pagina_1": [
       {
         "titulo": "Aquapark Tatralandia I",
@@ -6780,7 +6780,7 @@
       }
     ]
   },
-  "variedade": {
+  "VARIEDADE": {
     "pagina_1": [
       {
         "titulo": "ARTE 1 FHD",
@@ -7079,7 +7079,7 @@
       }
     ]
   },
-  "canaislegendados": {
+  "CANAIS LEGENDADOS": {
     "pagina_1": [
       {
         "titulo": "AXN FHD [LEG]",
@@ -7308,7 +7308,7 @@
       }
     ]
   },
-  "noticias": {
+  "NOTICIAS": {
     "pagina_1": [
       {
         "titulo": "BAND NEWS FHD",
@@ -7437,7 +7437,7 @@
       }
     ]
   },
-  "sports": {
+  "SPORTS": {
     "pagina_1": [
       {
         "titulo": "BAND SPORTS FHD",
@@ -7781,7 +7781,7 @@
       }
     ]
   },
-  "entretenimento": {
+  "ENTRETENIMENTO": {
     "pagina_1": [
       {
         "titulo": "BIS FHD",
@@ -7920,7 +7920,7 @@
       }
     ]
   },
-  "infantil": {
+  "INFANTIL": {
     "pagina_1": [
       {
         "titulo": "Box Kids HD",
@@ -8099,7 +8099,7 @@
       }
     ]
   },
-  "religiosos": {
+  "RELIGIOSOS": {
     "pagina_1": [
       {
         "titulo": "CANCAO NOVA ES FHD",
@@ -8268,7 +8268,7 @@
       }
     ]
   },
-  "cinepipocacomedia": {
+  "CINE PIPOCA / COMEDIA": {
     "pagina_1": [
       {
         "titulo": "CINE 01",
@@ -8372,7 +8372,7 @@
       }
     ]
   },
-  "cineskyskyplay": {
+  "CINE SKY / SKY PLAY": {
     "pagina_1": [
       {
         "titulo": "CINE SKY 01",
@@ -8526,7 +8526,7 @@
       }
     ]
   },
-  "cineflix": {
+  "CINEFLIX": {
     "pagina_1": [
       {
         "titulo": "Cineflix 01",
@@ -8620,7 +8620,7 @@
       }
     ]
   },
-  "24hshows": {
+  "24H-SHOWS": {
     "pagina_1": [
       {
         "titulo": "Clipes Gospel",
@@ -8709,7 +8709,7 @@
       }
     ]
   },
-  "especialnatal": {
+  "ESPECIAL NATAL": {
     "pagina_1": [
       {
         "titulo": "ESPECIAL DE NATAL",
@@ -8728,7 +8728,7 @@
       }
     ]
   },
-  "hbo": {
+  "HBO": {
     "pagina_1": [
       {
         "titulo": "HBO 2 FHD",
@@ -8897,7 +8897,7 @@
       }
     ]
   },
-  "netflix24hrs": {
+  "NETFLIX 24HRS": {
     "pagina_1": [
       {
         "titulo": "NETFLIX",
@@ -8981,7 +8981,7 @@
       }
     ]
   },
-  "paramountconmeboltv": {
+  "PARAMOUNT/CONMEBOL TV": {
     "pagina_1": [
       {
         "titulo": "PARAMOUNT / CONMEBOL 1",
@@ -9025,7 +9025,7 @@
       }
     ]
   },
-  "premieres": {
+  "PREMIERES": {
     "pagina_1": [
       {
         "titulo": "PFC 2 FHD",
@@ -9209,7 +9209,7 @@
       }
     ]
   },
-  "record": {
+  "RECORD": {
     "pagina_1": [
       {
         "titulo": "RD BAHIA FHD",
@@ -9498,7 +9498,7 @@
       }
     ]
   },
-  "sbt": {
+  "SBT": {
     "pagina_1": [
       {
         "titulo": "SBT 4K",
@@ -9637,7 +9637,7 @@
       }
     ]
   },
-  "telecine": {
+  "TELECINE": {
     "pagina_1": [
       {
         "titulo": "TC ACTION 4K",
@@ -9776,7 +9776,7 @@
       }
     ]
   },
-  "intercine": {
+  "INTERCINE": {
     "pagina_1": [
       {
         "titulo": "INTERCINE 01",
@@ -9855,7 +9855,7 @@
       }
     ]
   },
-  "jogosdehoje": {
+  "JOGOS DE HOJE": {
     "pagina_1": [
       {
         "titulo": "JOGOS DE HOJE",
@@ -9864,7 +9864,7 @@
       }
     ]
   },
-  "afazenda": {
+  "A FAZENDA": {
     "pagina_1": [
       {
         "titulo": "A FAZENDA",
@@ -9913,7 +9913,7 @@
       }
     ]
   },
-  "copinha2026": {
+  "COPINHA 2026 ⚽": {
     "pagina_1": [
       {
         "titulo": "COPINHA 01",
@@ -9977,7 +9977,7 @@
       }
     ]
   },
-  "bbb2026": {
+  "BBB 2026": {
     "pagina_1": [
       {
         "titulo": "Quarto Magia",
@@ -10051,7 +10051,7 @@
       }
     ]
   },
-  "lanamentos2021": {
+  "LANÇAMENTOS 2021": {
     "pagina_1": [
       {
         "titulo": "King's Man: A Origem (2021)",
@@ -10060,7 +10060,7 @@
       }
     ]
   },
-  "lanamentos2022": {
+  "LANÇAMENTOS 2022": {
     "pagina_1": [
       {
         "titulo": "O Infiltrado (2022)",
@@ -10069,7 +10069,7 @@
       }
     ]
   },
-  "lanamentos2024": {
+  "LANÇAMENTOS 2024": {
     "pagina_1": [
       {
         "titulo": "Sorria 2 (2024)",
@@ -10088,7 +10088,7 @@
       }
     ]
   },
-  "lanamentos2025": {
+  "LANÇAMENTOS 2025": {
     "pagina_1": [
       {
         "titulo": "Acompanhante Perfeita (2025)",
@@ -10107,7 +10107,7 @@
       }
     ]
   },
-  "18adultos": {
+  "18+  ADULTOS": {
     "pagina_1": [
       {
         "titulo": "24H Gay",
